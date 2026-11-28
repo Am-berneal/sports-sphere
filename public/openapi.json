@@ -1,0 +1,26 @@
+﻿{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Sports Sphere API",
+    "description": "API specification for the Sports Sphere college sports management prototype.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://sports-sphere-rsx4.onrender.com",
+      "description": "Sports Sphere deployed frontend"
+    }
+  ],
+  "paths": {
+    "/openapi.json": {
+      "get": {
+        "summary": "Get OpenAPI specification",
+        "responses": {
+          "200": {
+            "description": "OpenAPI specification retrieved successfully"
+          }
+        }
+      }
+    }
+  }
+}
